@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this atlas or dataset, please cite it as below."
+title: "European Port Water Intelligence Atlas (30 Major European Ports)"
+version: "1.0.0"
+date-released: "2026-12-12"
+url: "https://ingeniat.pro/european-port-water-intelligence-atlas/"
+repository-code: "https://github.com/ingeniat-es/european-port-water-intelligence"
+license: "CC-BY-4.0"
+authors:
+  - name: "Ingeniat Estudios y Proyectos SL"
+    city: "Ferrol"
+    country: "ES"
+    website: "https://ingeniat.pro"
+keywords:
+  - ballast water management
+  - BWMS
+  - European ports
+  - oceanography
+  - salinity
+  - temperature
+  - turbidity
+  - Copernicus Marine
+  - EMODnet Physics

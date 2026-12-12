@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>European Port Water Intelligence Atlas — Dashboard</title>
+<style>body{font-family:system-ui,sans-serif;margin:24px;max-width:1160px;color:#132030}
+h1{color:#0f2438;margin-bottom:4px}table{border-collapse:collapse;width:100%;margin-top:14px}
+td,th{border:1px solid #dbe3ec;padding:7px 10px;font-size:13px;text-align:left}
+th{background:#0f2438;color:#fff}tr:nth-child(even){background:#f6f9fc}
+a{color:#0b5ed7;text-decoration:none;font-weight:600}a:hover{text-decoration:underline}
+.meta{color:#4d5f72;font-size:13px;margin:4px 0}code{font-size:11.5px;color:#4d5f72}</style></head><body>
+<h1>European Port Water Intelligence Atlas</h1>
+<p class="meta">Dashboard · updated 2026-12-12 · <a href="atlas_map.html">Open Interactive Leaflet Map</a> (30 ports, 30 CMEMS model grid points) · 30 port profiles · <a href="../documentation/t006-data-quality-report.md">T-006 Data Quality Report</a></p>
+<p class="meta"><b>Strict channel separation:</b> Modelled columns = Copernicus Marine surface monthly reanalysis (30/30 ports, 41,228 rows). Observed columns = EMODnet Physics in-situ platforms within 60 km (18,608 rows, subsurface &gt;15 m excluded here, flagged anomalies excluded from displayed clean means). Channels are never merged.</p>
+<table>
+<thead><tr><th>Port</th><th>Country</th><th>Modelled Salinity</th><th>Modelled Temp</th><th>Observed Salinity (≤60 km)</th><th>Observed Temp (≤60 km)</th><th>Turbidity / Proxy</th></tr></thead>
+<tbody>
+<tr><td><a href='../documentation/port_profiles/BE-ANR.md'>Antwerp</a> <code>BE-ANR</code></td><td>Belgium</td><td>29.6 PSU</td><td>11.9 °C</td><td>—</td><td>—</td><td>0.28 m⁻¹ (attn proxy)</td></tr>
+<tr><td><a href='../documentation/port_profiles/DE-BRE.md'>Bremen</a> <code>DE-BRE</code></td><td>Germany</td><td>16.2 PSU</td><td>10.8 °C</td><td>18.8 PSU (172m)</td><td>11.3 °C (174m)</td><td>18.0 NTU (obs)</td></tr>
+<tr><td><a href='../documentation/port_profiles/DE-HAM.md'>Hamburg</a> <code>DE-HAM</code></td><td>Germany</td><td>0.09 PSU</td><td>10.8 °C</td><td>—</td><td>—</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/DK-CPH.md'>Copenhagen</a> <code>DK-CPH</code></td><td>Denmark</td><td>11.4 PSU</td><td>9.68 °C</td><td>11.5 PSU (68m)</td><td>10.6 °C (265m)</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/ES-ALG.md'>Algeciras</a> <code>ES-ALG</code></td><td>Spain</td><td>36.4 PSU</td><td>17.7 °C</td><td>—</td><td>—</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/ES-BCN.md'>Barcelona</a> <code>ES-BCN</code></td><td>Spain</td><td>38.0 PSU</td><td>18.3 °C</td><td>37.9 PSU (142m)</td><td>17.5 °C (146m)</td><td>140.0 NTU (obs)</td></tr>
+<tr><td><a href='../documentation/port_profiles/ES-BIL.md'>Bilbao</a> <code>ES-BIL</code></td><td>Spain</td><td>34.6 PSU</td><td>16.4 °C</td><td>34.8 PSU (93m)</td><td>17.3 °C (153m)</td><td>0.12 m⁻¹ (Kd490 proxy)</td></tr>
+<tr><td><a href='../documentation/port_profiles/ES-TAR.md'>Tarragona</a> <code>ES-TAR</code></td><td>Spain</td><td>38.0 PSU</td><td>18.7 °C</td><td>37.9 PSU (146m)</td><td>17.2 °C (151m)</td><td>140.0 NTU (obs)</td></tr>
+<tr><td><a href='../documentation/port_profiles/ES-VLC.md'>Valencia</a> <code>ES-VLC</code></td><td>Spain</td><td>37.8 PSU</td><td>19.4 °C</td><td>—</td><td>22.8 °C (8m)</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/FI-HEL.md'>Helsinki</a> <code>FI-HEL</code></td><td>Finland</td><td>4.38 PSU</td><td>7.30 °C</td><td>—</td><td>9.72 °C (11m)</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/FR-LHV.md'>Le Havre</a> <code>FR-LHV</code></td><td>France</td><td>26.4 PSU</td><td>13.1 °C</td><td>—</td><td>—</td><td>0.23 m⁻¹ (attn proxy)</td></tr>
+<tr><td><a href='../documentation/port_profiles/FR-MRS.md'>Marseille</a> <code>FR-MRS</code></td><td>France</td><td>38.1 PSU</td><td>17.1 °C</td><td>—</td><td>—</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/GB-SOU.md'>Southampton</a> <code>GB-SOU</code></td><td>United Kingdom</td><td>34.9 PSU</td><td>12.5 °C</td><td>—</td><td>—</td><td>0.23 m⁻¹ (attn proxy)</td></tr>
+<tr><td><a href='../documentation/port_profiles/GR-PIR.md'>Piraeus</a> <code>GR-PIR</code></td><td>Greece</td><td>39.0 PSU</td><td>20.3 °C</td><td>—</td><td>—</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/GR-SKG.md'>Thessaloniki</a> <code>GR-SKG</code></td><td>Greece</td><td>37.1 PSU</td><td>18.8 °C</td><td>—</td><td>—</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/IE-CORK.md'>Cork</a> <code>IE-CORK</code></td><td>Ireland</td><td>34.9 PSU</td><td>11.8 °C</td><td>—</td><td>—</td><td>0.19 m⁻¹ (attn proxy)</td></tr>
+<tr><td><a href='../documentation/port_profiles/IE-DUB.md'>Dublin</a> <code>IE-DUB</code></td><td>Ireland</td><td>34.3 PSU</td><td>11.3 °C</td><td>—</td><td>—</td><td>0.26 m⁻¹ (attn proxy)</td></tr>
+<tr><td><a href='../documentation/port_profiles/IT-GEN.md'>Genoa</a> <code>IT-GEN</code></td><td>Italy</td><td>38.0 PSU</td><td>18.8 °C</td><td>37.3 PSU (1m)</td><td>19.7 °C (14m)</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/IT-TRS.md'>Trieste</a> <code>IT-TRS</code></td><td>Italy</td><td>37.2 PSU</td><td>16.7 °C</td><td>35.6 PSU (1m)</td><td>17.7 °C (55m)</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/IT-VCE.md'>Venice</a> <code>IT-VCE</code></td><td>Italy</td><td>35.3 PSU</td><td>16.7 °C</td><td>—</td><td>—</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/NL-ROT.md'>Rotterdam</a> <code>NL-ROT</code></td><td>Netherlands</td><td>27.3 PSU</td><td>12.0 °C</td><td>19.4 PSU (103m)</td><td>12.9 °C (351m)</td><td>0.29 m⁻¹ (attn proxy)</td></tr>
+<tr><td><a href='../documentation/port_profiles/NO-OSL.md'>Oslo</a> <code>NO-OSL</code></td><td>Norway</td><td>22.2 PSU</td><td>8.64 °C</td><td>—</td><td>—</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/PL-GDN.md'>Gdansk</a> <code>PL-GDN</code></td><td>Poland</td><td>6.45 PSU</td><td>10.1 °C</td><td>—</td><td>—</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/PL-GDY.md'>Gdynia</a> <code>PL-GDY</code></td><td>Poland</td><td>6.82 PSU</td><td>9.87 °C</td><td>—</td><td>—</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/PT-LIS.md'>Lisbon</a> <code>PT-LIS</code></td><td>Portugal</td><td>31.9 PSU</td><td>16.3 °C</td><td>—</td><td>—</td><td>0.08 m⁻¹ (Kd490 proxy)</td></tr>
+<tr><td><a href='../documentation/port_profiles/PT-SIN.md'>Sines</a> <code>PT-SIN</code></td><td>Portugal</td><td>36.0 PSU</td><td>16.9 °C</td><td>—</td><td>—</td><td>0.07 m⁻¹ (Kd490 proxy)</td></tr>
+<tr><td><a href='../documentation/port_profiles/RO-CTN.md'>Constanta</a> <code>RO-CTN</code></td><td>Romania</td><td>16.6 PSU</td><td>14.4 °C</td><td>7.48 PSU (2m)</td><td>19.0 °C (2m)</td><td>31.8 NTU (obs)</td></tr>
+<tr><td><a href='../documentation/port_profiles/SE-GOT.md'>Gothenburg</a> <code>SE-GOT</code></td><td>Sweden</td><td>3.76 PSU</td><td>9.11 °C</td><td>23.8 PSU (21m)</td><td>11.1 °C (21m)</td><td>0.99 NTU (obs)</td></tr>
+<tr><td><a href='../documentation/port_profiles/SE-STO.md'>Stockholm</a> <code>SE-STO</code></td><td>Sweden</td><td>0.01 PSU</td><td>9.19 °C</td><td>5.36 PSU (14m)</td><td>8.26 °C (55m)</td><td>Gap</td></tr>
+<tr><td><a href='../documentation/port_profiles/TR-IST.md'>Istanbul</a> <code>TR-IST</code></td><td>Turkey</td><td>17.8 PSU</td><td>15.8 °C</td><td>—</td><td>—</td><td>Gap</td></tr>
+</tbody></table></body></html>
