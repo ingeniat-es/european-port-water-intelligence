@@ -38,3 +38,37 @@ Same grouping plus `season` (`DJF`, `MAM`, `JJA`, `SON`): `n_obs`, `n_raw_sample
 
 ## 4. `obs_vs_mod_consistency.csv` (`24` rows, `1,625` matched port-months)
 Matched-month validation comparing surface/coastal `OBSERVED` vs `MODELLED` (`anomaly_flag == "ok"`) per `(port_id, variable)`: `matched_months`, `obs_mean`, `mod_mean`, `bias_obs_minus_mod`, `mae`, `rmse`, `pearson_r`.
+
+## Verified Upstream Source DOIs
+
+All DOIs below were extracted from retrieved NetCDF metadata and the live Copernicus Marine STAC catalogue and verified via `doi.org` (DataCite / Crossref):
+
+### Copernicus Marine Service (CMEMS) Regional Reanalyses (10 Products)
+
+| Basin | Product ID | Official Dataset DOI | Associated Paper / Legacy DOI |
+|---|---|---|---|
+| Baltic Sea (8 ports) | `BALTICSEA_MULTIYEAR_PHY_003_011` | https://doi.org/10.48670/moi-00013 | — |
+| Baltic Sea (8 ports) | `BALTICSEA_MULTIYEAR_BGC_003_012` | https://doi.org/10.48670/moi-00012 | — |
+| North West Shelf (7 ports) | `NWSHELF_MULTIYEAR_PHY_004_009` | https://doi.org/10.48670/moi-00059 | — |
+| North West Shelf (7 ports) | `NWSHELF_MULTIYEAR_BGC_004_011` | https://doi.org/10.48670/moi-00058 | https://doi.org/10.1002/2017JC013490 |
+| Iberia–Biscay–Ireland (3 ports) | `IBI_MULTIYEAR_PHY_005_002` | https://doi.org/10.48670/moi-00029 | — |
+| Iberia–Biscay–Ireland (3 ports) | `IBI_MULTIYEAR_BGC_005_003` | https://doi.org/10.48670/moi-00028 | https://doi.org/10.1016/j.jmarsys.2016.02.007 |
+| Mediterranean Sea (10 ports) | `MEDSEA_MULTIYEAR_PHY_006_004` | https://doi.org/10.48670/mds-00375 | https://doi.org/10.25423/CMCC/MEDSEA_MULTIYEAR_PHY_006_004_E3R1 · https://doi.org/10.3389/feart.2021.702285 |
+| Mediterranean Sea (10 ports) | `MEDSEA_MULTIYEAR_BGC_006_008` | https://doi.org/10.25423/CMCC/MEDSEA_MULTIYEAR_BGC_006_008_MEDBFM3I | https://doi.org/10.25423/CMCC/MEDSEA_MULTIYEAR_BGC_006_008_MEDBFM3 · https://doi.org/10.3389/fmars.2021.741486 |
+| Black Sea (2 ports) | `BLKSEA_MULTIYEAR_PHY_007_004` | https://doi.org/10.48670/mds-00356 | — |
+| Black Sea (2 ports) | `BLKSEA_MULTIYEAR_BGC_007_005` | https://doi.org/10.48670/mds-00372 | https://doi.org/10.25423/CMCC/BLKSEA_REANALYSIS_BIO_007_005_BAMHBI |
+
+### EMODnet Physics & In-Situ Reference DOIs
+
+| DOI | Publisher / Scope |
+|---|---|
+| https://doi.org/10.17882/42182 | SEANOE / Argo GDAC — Argo float data & metadata (`7900491`, `1902683`) |
+| https://doi.org/10.13155/59938 | Copernicus Marine In Situ TAC — NetCDF Format Manual (`8901016`, `FAJ7648`) |
+| https://doi.org/10.13155/43494 | Copernicus Marine In Situ TAC — Product User Manual (`INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030`) |
+| https://doi.org/10.13155/53381 | Copernicus Marine In Situ TAC — Physical Parameters List |
+| https://doi.org/10.13155/40846 | Copernicus Marine In Situ TAC — System Requirements Document (SRD) |
+| https://doi.org/10.13155/36230 | Coriolis Data Centre — Near Real-Time Quality Control Recommendations |
+| https://doi.org/10.25607/OBP-133 | IMOS / Ocean Best Practices — Glider QA/QC Manual (`8901016`) |
+| https://doi.org/10.25607/OBP-1443 | UNESCO-IOC / Ocean Best Practices — Sea Level Measurement Manual (`Kobenhavn`, `E4BronSodertalje`) |
+
+*Coastal mooring/buoy stations retrieved via EMODnet Physics carry no individual DOI in their NetCDF metadata and are attributed to EMODnet Physics (`https://emodnet.ec.europa.eu/en/physics`, CC BY 4.0). Port coordinates derive from Wikidata (CC0 1.0).*

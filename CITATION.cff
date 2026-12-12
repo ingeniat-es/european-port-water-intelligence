@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this atlas or dataset, please cite it as below."
 title: "European Port Water Intelligence Atlas (30 Major European Ports)"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-12"
 url: "https://ingeniat.pro/european-port-water-intelligence-atlas/"
 repository-code: "https://github.com/ingeniat-es/european-port-water-intelligence"
@@ -21,3 +21,43 @@ keywords:
   - turbidity
   - Copernicus Marine
   - EMODnet Physics
+references:
+  - type: dataset
+    title: "Baltic Sea Physics Reanalysis (BALTICSEA_MULTIYEAR_PHY_003_011)"
+    doi: "10.48670/moi-00013"
+  - type: dataset
+    title: "Baltic Sea Biogeochemistry Reanalysis (BALTICSEA_MULTIYEAR_BGC_003_012)"
+    doi: "10.48670/moi-00012"
+  - type: dataset
+    title: "Atlantic - European North West Shelf - Ocean Physics Reanalysis (NWSHELF_MULTIYEAR_PHY_004_009)"
+    doi: "10.48670/moi-00059"
+  - type: dataset
+    title: "Atlantic - European North West Shelf - Ocean Biogeochemistry Reanalysis (NWSHELF_MULTIYEAR_BGC_004_011)"
+    doi: "10.48670/moi-00058"
+  - type: dataset
+    title: "Atlantic - Iberian Biscay Irish - Ocean Physics Reanalysis (IBI_MULTIYEAR_PHY_005_002)"
+    doi: "10.48670/moi-00029"
+  - type: dataset
+    title: "Atlantic - Iberian Biscay Irish - Ocean BioGeoChemistry Hindcast (IBI_MULTIYEAR_BGC_005_003)"
+    doi: "10.48670/moi-00028"
+  - type: dataset
+    title: "Mediterranean Sea Physics Reanalysis (MEDSEA_MULTIYEAR_PHY_006_004)"
+    doi: "10.48670/mds-00375"
+  - type: dataset
+    title: "Mediterranean Sea Biogeochemistry Reanalysis (MEDSEA_MULTIYEAR_BGC_006_008)"
+    doi: "10.25423/CMCC/MEDSEA_MULTIYEAR_BGC_006_008_MEDBFM3I"
+  - type: dataset
+    title: "Black Sea Physics Reanalysis (BLKSEA_MULTIYEAR_PHY_007_004)"
+    doi: "10.48670/mds-00356"
+  - type: dataset
+    title: "Black Sea Biogeochemistry Reanalysis (BLKSEA_MULTIYEAR_BGC_007_005)"
+    doi: "10.48670/mds-00372"
+  - type: dataset
+    title: "Argo float data and metadata from Global Data Assembly Centre (Argo GDAC)"
+    doi: "10.17882/42182"
+  - type: manual
+    title: "Copernicus Marine In Situ TAC NetCDF Format Manual"
+    doi: "10.13155/59938"
+  - type: manual
+    title: "Copernicus Marine In Situ TAC Product User Manual"
+    doi: "10.13155/43494"
